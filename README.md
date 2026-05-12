@@ -90,13 +90,9 @@ michelle = {
 
 ---
 
-## 📈 Estatísticas GitHub
+## 📈 Atividade
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=michellepichau&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michellepichau&layout=compact&theme=default&hide_border=true" />
-</div>
-
+![GitHub Streak](https://streak-stats.demolab.com?user=michellepichau&theme=transparent&hide_border=true&locale=pt_BR)
 ---
 
 <div align="center">
