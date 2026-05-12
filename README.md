@@ -90,11 +90,6 @@ michelle = {
 
 ---
 
-## 📈 Atividade
-
-![GitHub Streak](https://streak-stats.demolab.com?user=michellepichau&theme=transparent&hide_border=true&locale=pt_BR)
----
-
 <div align="center">
   <i>Construindo na interseção entre backend sólido e inteligência artificial aplicada. 🚀</i>
 </div>
