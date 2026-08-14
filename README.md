@@ -1,6 +1,6 @@
 # Oiee, eu sou a Michelle Pichau 👩‍💻
 
-> Desenvolvedora com foco em **backend Python** e **Inteligência Artificial** — estudando o ecossistema de plataformas agênticas, LLMs e orquestração de agentes de IA.
+> Software Developer | AI Engineering | Data — experiência em desenvolvimento de software, APIs e bancos de dados, com especialização em Dados e Inteligência Artificial e foco no desenvolvimento de soluções de IA, LLMs e sistemas agênticos.
 
 📍 Joinville, SC — Brasil &nbsp;|&nbsp; 🔗 [LinkedIn](www.linkedin.com/in/michelle-pichau-3b76881a2) &nbsp;|&nbsp; 📬 Aberta a oportunidades remotas
 
@@ -58,35 +58,20 @@
 michelle = {
     "localização":     "Joinville, SC 🇧🇷",
     "estudando":       [
-        "plataformas agênticas",     # multi-agentes, orquestração
-        "LangGraph",                 # grafos de agentes, fluxos complexos
-        "LangChain + RAG",           # recuperação e memória
-        "Langfuse",                  # observabilidade de LLMs
-        "FastAPI",                   # APIs REST escaláveis
-        "MCP + definição de skills", # model context protocol
-        "prompt engineering",        # design de prompts para LLMs
-        "Google Cloud + Docker",     # infra e deploy
-        "GitHub Actions",            # CI/CD
+        "plataformas agênticas",  
+        "LangGraph",                
+        "LangChain + RAG",         
+        "Langfuse",                  
+        "FastAPI",                 
+        "MCP + definição de skills",
+        "prompt engineering",      
+        "Google Cloud + Docker",   
+        "GitHub Actions",           
     ],
     "interesse_central": "plataformas de IA com multi-agentes e multi-modelos",
     "disponível":        True
 }
 ```
-
----
-
-## 📚 Roadmap de estudos — alinhado ao ecossistema de IA moderno
-
-| Etapa | Tema | Status |
-|-------|------|--------|
-| 1 | Python avançado — OOP, estruturas, boas práticas | 🔄 Em andamento |
-| 2 | FastAPI + SQLAlchemy + PostgreSQL | 🔄 Em andamento |
-| 3 | LangChain — chains, tools, memória | 📅 Próximo |
-| 4 | RAG — embeddings + banco vetorial | 📅 Próximo |
-| 5 | LangGraph — agentes e grafos de fluxo | 📅 Próximo |
-| 6 | Langfuse — observabilidade de pipelines de IA | 📅 Próximo |
-| 7 | MCP e definição de skills | 📅 Próximo |
-| 8 | Docker + Google Cloud + GitHub Actions | 📅 Próximo |
 
 ---
 
