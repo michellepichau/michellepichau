@@ -1,6 +1,6 @@
 # Oiee, eu sou a Michelle Pichau 👩‍💻
 
-> Software Developer | AI Engineering | Data — experiência em desenvolvimento de software, APIs e bancos de dados, com especialização em Dados e Inteligência Artificial e foco no desenvolvimento de soluções de IA, LLMs e sistemas agênticos.
+> **Software Developer | AI Engineering | Data** — experiência em desenvolvimento de software, APIs e bancos de dados, com especialização em Dados e Inteligência Artificial e foco no desenvolvimento de soluções de IA, LLMs e sistemas agênticos.
 
 📍 Joinville, SC — Brasil &nbsp;|&nbsp; 🔗 [LinkedIn](www.linkedin.com/in/michelle-pichau-3b76881a2) &nbsp;|&nbsp; 📬 Aberta a oportunidades remotas
 
